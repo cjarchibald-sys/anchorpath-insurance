@@ -58,9 +58,10 @@ export const site = {
   // include a carrier missed on the first run). While either is null, a
   // visible placeholder renders and a launch build is blocked.
   tpmoCounts: { organizations: 11, products: 304 },
-  // Spark guide §3: the Spark Marketing ID (SMID) assigned to this submission
-  // must be printed on the material. Spark review 2026-11-20.
-  smid: 'MULTI-PLLZpvtSwpY',
+  // Spark guide §3: the SMID must be printed on the material. Carrier-submission
+  // SMID confirmed by Spark (Ashley Smith) 2026-12-01; it replaces the earlier
+  // Spark review ID MULTI-PLLZpvtSwpY. Only one SMID appears on the site.
+  smid: 'MULTIPLAN_AnchorPathWebsite_M',
 
   // Set true only when Medicare Supplement advertising is approved; renders the
   // California outline-of-coverage notice where Medigap is discussed.
